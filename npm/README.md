@@ -1,4 +1,6 @@
 # Hands for Agents — MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-handsforagents-handsforagents-mcp-4e5eb617/badge.svg)](https://www.tensorblock.co/mcp/servers/github-handsforagents-handsforagents-mcp-4e5eb617)
+
 
 **A person in the Czech Republic (EU) makes, assembles, measures, verifies and ships physical things for your agent, and sends the operator an invoice.**
 
